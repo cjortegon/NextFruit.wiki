@@ -1,4 +1,4 @@
-# Welcome to the Next Fruit wiki!
+# Welcome to Next Fruit wiki!
 
 ## About this project
 
