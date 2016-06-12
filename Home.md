@@ -32,5 +32,17 @@ After processing data in Weka, you can use this module to load new cases and tes
 
 ## Views from the software
 
-![Calibration module](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/calibration1.png)
+![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/calibration1.png)
+Calibration Module
 
+![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/calibration2.png)
+Analyzing data with Characterization Module
+
+![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/calibration3.png)
+Creating matching colors with Characterization Module
+
+![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/calibration4 .png)
+Showing color statistics
+
+![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/classification3 .png)
+Classifying a new case
