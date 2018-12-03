@@ -33,16 +33,16 @@ After processing data in Weka to generate a new classification model, you can us
 ## User interfaces in the software
 
 Calibration Module:
-![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/calibration1.png)
+![](https://s3.amazonaws.com/camilo.ortegon/github/nextfruit/calibration1.png)
 
 Analyzing data with Characterization Module:
-![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/characterization2.png)
+![](https://s3.amazonaws.com/camilo.ortegon/github/nextfruit/characterization2.png)
 
 Creating matching colors with Characterization Module:
-![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/characterization3.png)
+![](https://s3.amazonaws.com/camilo.ortegon/github/nextfruit/characterization3.png)
 
 Showing color statistics:
-![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/characterization4.png)
+![](https://s3.amazonaws.com/camilo.ortegon/github/nextfruit/characterization4.png)
 
 Classifying a new case:
-![](https://dl.dropboxusercontent.com/u/13898729/github_wiki/nextfruit/classification3.png)
+![](https://s3.amazonaws.com/camilo.ortegon/github/nextfruit/classification3.png)
